@@ -23,7 +23,7 @@ st.divider()
 st.subheader("ประเภทตั๋ว")
 col1, col2, col3 = st.columns(3)
 with col1:
-  st.info("Staneard")
+  st.info("Standard")
   st.write("100 บาท")
 with col2:
   st.info("Vip")
@@ -38,7 +38,7 @@ st.subheader("แบบฟอร์มสั่งซื้อ")
 name = st.text_input("ชื่อผู้ซื้อ")
 ticket = st.selectbox(
     "เลือกประเภทตั๋ว",
-    ["Standardt","Vip","Premium"]
+    ["Standard","Vip","Premium"]
 )
 
 quantity = st.number_input(
